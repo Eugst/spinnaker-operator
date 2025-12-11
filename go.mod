@@ -3,8 +3,6 @@ module github.com/armory/spinnaker-operator
 require (
 	github.com/armory/go-yaml-tools v0.0.0-20200316192928-75770481ad01
 	github.com/aws/aws-sdk-go v1.28.9
-	github.com/aws/aws-sdk-go-v2/config v1.1.6 // indirect
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.5.0 // indirect
 	github.com/cenkalti/backoff/v4 v4.0.2
 	github.com/emicklei/go-restful v2.9.3+incompatible // indirect
 	github.com/evanphx/json-patch v4.5.0+incompatible
@@ -15,7 +13,9 @@ require (
 	github.com/go-openapi/spec v0.19.0
 	github.com/gogo/protobuf v1.3.0 // indirect
 	github.com/golang/mock v1.4.3
+	github.com/google/go-cmp v0.5.4 // indirect
 	github.com/hashicorp/golang-lru v0.5.3 // indirect
+	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/mitchellh/mapstructure v1.1.2
 	github.com/onsi/ginkgo v1.10.1 // indirect
 	github.com/onsi/gomega v1.7.0 // indirect
@@ -29,7 +29,7 @@ require (
 	github.com/stretchr/testify v1.4.0
 	go.uber.org/atomic v1.4.0 // indirect
 	golang.org/x/crypto v0.0.0-20190911031432-227b76d455e7 // indirect
-	golang.org/x/sys v0.0.0-20190912141932-bc967efca4b8 // indirect
+	golang.org/x/sys v0.1.0 // indirect
 	gomodules.xyz/jsonpatch/v2 v2.0.1
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 	gopkg.in/yaml.v2 v2.2.8
